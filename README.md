@@ -3,6 +3,7 @@
 ## Files
 - `index.html` — landing page, account-support section, and download link
 - `privacy.html` — Privacy Policy page
+- `favicon.svg` — AlertMe bell icon used as the website favicon
 - `style.css` — shared responsive styling
 - `privacy.css` — Privacy Policy layout and responsive styling
 - `script.js` — sets the current year in the footer
